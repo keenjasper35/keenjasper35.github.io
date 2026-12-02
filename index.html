@@ -1,0 +1,1270 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑蚂蚁电视影院_家庭影院高清片源社区_黑蚂蚁电视影院官网</title>
+<meta name="description" content="黑蚂蚁电视影院官方网站，专注大屏观影的高清正版内容平台，汇聚电影、剧集、纪录片与创作者影单，为家庭提供专业、值得信赖的客厅影院体验。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314121a'/%3E%3Ccircle cx='20' cy='22' r='5' fill='%23ff5a3c'/%3E%3Ccircle cx='20' cy='42' r='5' fill='%23ff5a3c'/%3E%3Ccircle cx='44' cy='22' r='5' fill='%23ff5a3c'/%3E%3Ccircle cx='44' cy='42' r='5' fill='%23ff5a3c'/%3E%3Crect x='26' y='30' width='12' height='4' fill='%23f4f0ff'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#14121a;
+  --ink-2:#241f2e;
+  --paper:#f6f4f1;
+  --card:#ffffff;
+  --line:#e3ddd6;
+  --accent:#ff5a3c;
+  --accent-2:#7b5cff;
+  --gold:#f2b544;
+  --muted:#6d6577;
+  --radius:16px;
+  --head-h:118px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800}
+p{margin:0 0 12px}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* 吸顶：公告条 + 页头 */
+.sticky-shell{
+  position:sticky;top:0;z-index:80;
+  background:rgba(246,244,241,.94);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.notice-bar{
+  background:var(--ink);
+  color:#efe9ff;
+  font-size:13px;
+  letter-spacing:.2px;
+}
+.notice-bar .wrap{
+  display:flex;align-items:center;gap:12px;
+  padding:8px 0;overflow:hidden;
+}
+.notice-tag{
+  flex:0 0 auto;background:var(--accent);color:#fff;
+  font-weight:700;font-size:11px;padding:2px 9px;border-radius:99px;
+  letter-spacing:1px;
+}
+.notice-track{display:flex;gap:28px;overflow:hidden;white-space:nowrap;flex:1}
+.notice-track span{opacity:.92}
+.notice-track b{color:var(--gold);font-weight:600}
+
+header.site-head{padding:10px 0}
+.head-inner{display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.brand-mark{width:42px;height:42px;border-radius:12px;background:var(--ink);display:grid;place-items:center}
+.brand-mark svg{width:26px;height:26px}
+.brand-name{font-size:19px;font-weight:800;letter-spacing:.5px;line-height:1.15}
+.brand-name small{display:block;font-size:10px;font-weight:500;letter-spacing:2.4px;color:var(--muted)}
+nav.main-nav{margin-left:8px}
+nav.main-nav ul{display:flex;gap:4px;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:8px 13px;border-radius:99px;font-size:14.5px;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover{background:#ece7e0;color:var(--ink)}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search-box{position:relative;display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:99px;padding:5px 5px 5px 15px}
+.search-box input{border:0;outline:0;background:none;width:168px;font-size:14px;color:var(--ink)}
+.search-box input::placeholder{color:#a49aae}
+.search-box button{background:var(--ink);color:#fff;border-radius:99px;padding:7px 16px;font-size:13.5px;font-weight:600}
+.search-hint{
+  position:absolute;top:calc(100% + 8px);left:0;right:0;background:#fff;border:1px solid var(--line);
+  border-radius:12px;box-shadow:0 16px 40px rgba(20,18,26,.13);padding:8px;font-size:13px;display:none;z-index:90;
+}
+.search-hint.on{display:block}
+.search-hint p{margin:0;padding:6px 8px;border-radius:8px;color:var(--muted);font-size:12.5px}
+.search-hint p b{color:var(--accent)}
+.btn-ghost{border:1px solid var(--ink);border-radius:99px;padding:8px 17px;font-size:14px;font-weight:600;transition:.2s}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.nav-toggle{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px;transition:.25s}
+.mobile-panel{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-panel.open{display:block}
+.mobile-panel ul{display:grid;gap:2px;padding:12px 0}
+.mobile-panel a{display:block;padding:10px 14px;border-radius:10px;font-size:15px}
+.mobile-panel a:hover{background:#f3eee8}
+
+/* 通用 section */
+section{scroll-margin-top:calc(var(--head-h) + 10px)}
+.sec{padding:62px 0}
+.sec-head{display:flex;align-items:flex-end;gap:18px;margin-bottom:28px;flex-wrap:wrap}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:2.6px;color:var(--accent);text-transform:uppercase}
+.sec-head h2{font-size:clamp(24px,3vw,33px);letter-spacing:-.4px}
+.sec-head .sub{color:var(--muted);font-size:14.5px;max-width:520px;margin-left:auto}
+.kw{color:var(--accent-2);font-weight:700}
+
+/* S2 首屏 6:4 大幅图文 */
+.hero{padding:44px 0 22px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr);gap:38px;align-items:center}
+.hero-copy .badge{
+  display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  border-radius:99px;padding:6px 14px;font-size:12.5px;font-weight:600;color:var(--ink-2);margin-bottom:20px;
+}
+.hero-copy .badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block}
+h1{font-size:clamp(34px,5vw,56px);letter-spacing:-1.6px;line-height:1.1}
+h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{margin-top:18px;font-size:16.5px;color:#4a4354;max-width:560px}
+.hero-intro{
+  margin-top:22px;font-size:14.5px;color:#544c60;background:#fff;border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;padding:16px 18px;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn-main{background:var(--accent);color:#fff;border-radius:99px;padding:13px 28px;font-weight:700;font-size:15px;box-shadow:0 12px 26px rgba(255,90,60,.28);transition:.22s}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(255,90,60,.36)}
+.btn-line{border:1px solid var(--ink);border-radius:99px;padding:13px 26px;font-weight:600;font-size:15px;transition:.22s;background:#fff}
+.btn-line:hover{background:var(--ink);color:#fff}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:22px;overflow:hidden;background:var(--ink);box-shadow:0 30px 60px rgba(20,18,26,.24);
+  aspect-ratio:4/3;
+}
+.hero-visual svg{width:100%;height:100%;display:block}
+.hero-stats{display:flex;gap:10px;margin-top:16px}
+.stat{
+  flex:1;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;
+}
+.stat b{display:block;font-size:22px;letter-spacing:-.6px}
+.stat span{font-size:12px;color:var(--muted)}
+
+/* 关键词解析 杂志编排 */
+.analysis{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.analysis-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start}
+.analysis-aside{position:relative;padding:26px;background:var(--ink);color:#eae4ff;border-radius:20px}
+.analysis-aside h3{color:#fff;font-size:19px;margin-bottom:12px}
+.analysis-aside p{font-size:13.8px;color:#c4bcda}
+.analysis-aside .tag-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.chip{font-size:12px;padding:5px 12px;border-radius:99px;background:rgba(255,255,255,.09);color:#e2dbff;border:1px solid rgba(255,255,255,.14)}
+.analysis-body h3{font-size:19.5px;margin:26px 0 10px;padding-left:14px;position:relative}
+.analysis-body h3::before{content:"";position:absolute;left:0;top:6px;width:5px;height:18px;border-radius:3px;background:var(--accent)}
+.analysis-body p{font-size:15px;color:#423b4e}
+.analysis-body .pull{
+  margin:22px 0;padding:18px 22px;border-radius:14px;background:var(--paper);
+  font-size:16px;font-weight:600;color:var(--ink);border-left:4px solid var(--gold);
+}
+
+/* S3 焦点内容 */
+.focus-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:26px}
+.focus-main{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.25s}
+.focus-main:hover{transform:translateY(-3px);box-shadow:0 20px 44px rgba(20,18,26,.1)}
+.focus-cover{aspect-ratio:16/9;background:var(--ink-2)}
+.focus-cover svg{width:100%;height:100%}
+.focus-body{padding:20px 22px}
+.focus-body h3{font-size:21px;margin-bottom:8px}
+.focus-body p{color:#524a5e;font-size:14.5px}
+.meta-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--muted);margin-top:10px}
+.pill{font-size:11.5px;padding:3px 10px;border-radius:99px;background:#f1ece5;color:#5b5268;font-weight:600}
+.pill.acc{background:rgba(255,90,60,.1);color:var(--accent)}
+.focus-list{display:grid;gap:12px}
+.focus-item{
+  display:grid;grid-template-columns:56px 1fr;gap:14px;background:#fff;border:1px solid var(--line);
+  border-radius:16px;padding:14px 16px;transition:.2s;align-items:start;
+}
+.focus-item:hover{border-color:var(--accent);transform:translateX(3px)}
+.focus-item .idx{font-size:22px;font-weight:800;color:#d9d2e6;letter-spacing:-1px}
+.focus-item h4{font-size:15.5px;margin-bottom:4px}
+.focus-item p{font-size:13px;color:#6d6577;margin:0}
+.ops{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.op{
+  display:inline-flex;align-items:center;gap:6px;font-size:12.5px;border:1px solid var(--line);
+  border-radius:99px;padding:5px 13px;background:#fff;transition:.18s;color:#4d4559;
+}
+.op:hover{border-color:var(--ink);color:var(--ink)}
+.op.on{background:rgba(255,90,60,.1);border-color:var(--accent);color:var(--accent);font-weight:700}
+.op svg{width:14px;height:14px}
+
+/* 视频流 单列图文 */
+.video-list{display:grid;gap:16px}
+.v-item{
+  display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr) auto;gap:22px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;transition:.22s;
+}
+.v-item:hover{box-shadow:0 16px 36px rgba(20,18,26,.09);border-color:#d3cbc2}
+.v-thumb{aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--ink-2)}
+.v-thumb svg{width:100%;height:100%}
+.v-main h4{font-size:17px;margin-bottom:6px}
+.v-main p{font-size:13.5px;color:#5d5569;margin:0 0 8px}
+.v-side{text-align:right;font-size:12.5px;color:var(--muted);min-width:120px}
+.v-side b{display:block;font-size:15px;color:var(--ink)}
+.v-side .ops{justify-content:flex-end;margin-top:8px}
+
+/* 专题 3 */
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;
+  transition:.24s;
+}
+.topic:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(20,18,26,.1)}
+.topic .st{font-size:11.5px;font-weight:700;letter-spacing:1px;color:var(--accent-2);margin-bottom:8px}
+.topic h3{font-size:18.5px;margin-bottom:8px}
+.topic p{font-size:13.8px;color:#5d5569}
+.topic ul{margin-top:12px;display:grid;gap:8px}
+.topic li{font-size:13.5px;padding-left:18px;position:relative;color:#433b50}
+.topic li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:2px;background:var(--gold)}
+.topic .status{margin-top:auto;padding-top:14px;font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.topic .status i{width:7px;height:7px;border-radius:50%;background:#2fbf71;display:block}
+
+/* 创作者 双列简介 */
+.author-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.author{
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;transition:.22s;
+}
+.author:hover{transform:translateY(-3px);box-shadow:0 18px 38px rgba(20,18,26,.09)}
+.author-top{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.avatar{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:19px;color:#fff;flex:0 0 auto}
+.author-top h3{font-size:17px;margin-bottom:2px}
+.author-top span{font-size:12.5px;color:var(--muted)}
+.author p{font-size:13.7px;color:#524a5e}
+.author-data{display:flex;gap:18px;margin-top:12px;font-size:12.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px}
+.author-data b{color:var(--ink);font-size:15px;display:block}
+.author .more{margin-top:12px;font-size:13px;color:var(--accent);font-weight:700}
+
+/* 榜单 */
+.board-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.board{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+.board h3{font-size:16.5px;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.board h3 span{font-size:11px;background:var(--ink);color:#fff;border-radius:6px;padding:2px 7px;font-weight:600}
+.board ol{display:grid;gap:11px}
+.board li{display:flex;gap:12px;align-items:flex-start;font-size:13.8px}
+.board li i{font-style:normal;font-weight:800;color:var(--accent);width:20px;flex:0 0 auto}
+.board li small{display:block;color:var(--muted);font-size:12px}
+
+/* 评论 双列短评 + 引用 */
+.comment-wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:26px}
+.comment-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cm{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;font-size:13.6px;color:#4b4358}
+.cm .who{display:flex;align-items:center;gap:9px;margin-bottom:8px}
+.cm .who b{font-size:13.5px;color:var(--ink)}
+.cm .who em{font-style:normal;font-size:11.5px;color:var(--muted)}
+.mini-av{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:12px;font-weight:700;flex:0 0 auto}
+.quote-card{background:var(--ink);color:#ece6ff;border-radius:20px;padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+.quote-card h3{color:#fff;font-size:18px;margin-bottom:16px}
+.quote-card blockquote{margin:0 0 14px;padding-left:16px;border-left:3px solid var(--accent);font-size:14.2px;color:#d4ccec}
+.quote-card .rating{display:flex;gap:6px;align-items:center;color:var(--gold);font-weight:700;font-size:15px}
+.rating small{color:#b7aed0;font-weight:400;font-size:12px}
+
+/* FAQ + 动态 + 合作 */
+.info-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:28px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:700;font-size:14.6px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--accent);font-weight:800}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:10px 0 0;font-size:13.8px;color:#544c60}
+.news li{display:grid;grid-template-columns:78px 1fr;gap:14px;padding:13px 0;border-bottom:1px dashed var(--line);font-size:13.8px}
+.news li time{color:var(--muted);font-size:12.5px}
+.news li b{display:block;font-size:14.5px;color:var(--ink);margin-bottom:2px}
+.partners{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.partner{border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-size:13px;font-weight:700;color:#4a4256;background:#fff}
+
+/* 投稿联系 */
+.submit-band{
+  margin-top:2px;background:linear-gradient(120deg,#181220,#2a1f3d 60%,#3a2456);color:#f1ecff;border-radius:24px;
+  padding:40px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:30px;align-items:center;
+}
+.submit-band h2{font-size:clamp(22px,3vw,30px);color:#fff}
+.submit-band p{color:#c6bde0;font-size:14.5px;margin-top:10px}
+.submit-form{display:flex;gap:10px;background:rgba(255,255,255,.08);padding:8px;border-radius:14px;border:1px solid rgba(255,255,255,.15)}
+.submit-form input{flex:1;background:none;border:0;outline:0;color:#fff;padding:10px 12px;font-size:14px}
+.submit-form input::placeholder{color:#a89ec4}
+.submit-form button{background:var(--accent);color:#fff;border-radius:10px;padding:10px 22px;font-weight:700}
+
+footer.site-footer{background:var(--ink);color:#c8c0da;padding:52px 0 26px;margin-top:56px}
+.foot-grid{display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2.6fr));gap:30px}
+.foot-brand .brand-name{color:#fff}
+.foot-brand small{color:#8f86a6}
+.foot-brand p{font-size:13.2px;color:#9c92b4;margin-top:14px;max-width:300px}
+.foot-col h4{font-size:13.5px;color:#fff;margin-bottom:12px;letter-spacing:.6px}
+.foot-col a,.foot-col span{display:block;font-size:13px;color:#a49ab8;margin-bottom:8px;transition:.2s}
+.foot-col a:hover{color:var(--gold)}
+.foot-bottom{
+  margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);
+  font-size:12.3px;color:#8b81a2;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+}
+
+/* 返回顶部 & toast */
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;
+  display:grid;place-items:center;box-shadow:0 12px 26px rgba(20,18,26,.32);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:11px 22px;border-radius:99px;font-size:13.5px;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+  box-shadow:0 14px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{position:fixed;inset:0;background:rgba(16,12,24,.6);display:none;align-items:center;justify-content:center;padding:20px;z-index:130}
+.modal.open{display:flex}
+.modal-card{background:#fff;border-radius:20px;max-width:520px;width:100%;padding:26px;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.3)}
+.modal-card h3{font-size:20px;margin-bottom:10px}
+.modal-card p{font-size:14px;color:#544c60}
+.modal-close{position:absolute;right:14px;top:12px;font-size:22px;color:#8b8298;line-height:1}
+.field{display:grid;gap:8px;margin-top:12px}
+.field input,.field textarea{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:14px;outline:0}
+.field textarea{min-height:90px;resize:vertical}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.share-row span{border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-size:13px;cursor:pointer;transition:.2s}
+.share-row span:hover{border-color:var(--accent);color:var(--accent)}
+
+@media (max-width:1000px){
+  nav.main-nav{display:none}
+  .nav-toggle{display:block}
+  .hero-grid,.analysis-grid,.focus-grid,.comment-wrap,.info-grid,.submit-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:120px}
+}
+@media (max-width:720px){
+  .v-item{grid-template-columns:1fr}
+  .v-side{text-align:left;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .v-side .ops{justify-content:flex-start}
+  .comment-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .head-tools .btn-ghost{display:none}
+  .hero-stats{flex-wrap:wrap}
+  .stat{min-width:calc(50% - 5px)}
+  .submit-band{padding:26px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="notice-bar">
+    <div class="wrap">
+      <span class="notice-tag">官方发布</span>
+      <div class="notice-track">
+        <span><b>11月26日</b> 冬季片单「银幕暖冬」上线，新增 128 部高清正版片源</span>
+        <span><b>11月25日</b> 创作者扶持计划第三期开放报名，投稿入口已开启</span>
+        <span><b>11月24日</b> 大屏 4K 专区完成升级，支持杜比视界片源筛选</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="黑蚂蚁电视影院官网首页">
+        <span class="brand-mark">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="20" cy="22" r="5" fill="#ff5a3c"/><circle cx="20" cy="42" r="5" fill="#ff5a3c"/><circle cx="44" cy="22" r="5" fill="#ff5a3c"/><circle cx="44" cy="42" r="5" fill="#ff5a3c"/><rect x="26" y="30" width="12" height="4" fill="#f4f0ff"/></svg>
+        </span>
+        <span class="brand-name">黑蚂蚁电视影院<small>BLACK ANT CINEMA</small></span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <ul>
+          <li><a href="#focus">焦点推荐</a></li>
+          <li><a href="#videos">视频内容</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#boards">口碑榜</a></li>
+          <li><a href="#comments">用户评价</a></li>
+          <li><a href="#faq">帮助</a></li>
+        </ul>
+      </nav>
+      <div class="head-tools">
+        <form class="search-box" role="search" onsubmit="return false;">
+          <label class="sr" for="q">搜索片名、创作者或专题</label>
+          <input id="q" type="search" placeholder="搜索片名 / 创作者" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+          <div class="search-hint" id="searchHint"></div>
+        </form>
+        <button class="btn-ghost" type="button" data-open="submitModal">投稿入口</button>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-panel" id="mobilePanel">
+      <div class="wrap">
+        <ul>
+          <li><a href="#focus">焦点推荐</a></li>
+          <li><a href="#videos">视频内容</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#boards">口碑榜</a></li>
+          <li><a href="#comments">用户评价</a></li>
+          <li><a href="#faq">帮助与联系</a></li>
+          <li><a href="#submit" data-open="submitModal">投稿入口</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 首屏 -->
+  <section class="hero wrap" aria-labelledby="heroTitle">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="badge"><i></i>黑蚂蚁电视影院 · 官方网站</span>
+        <h1 id="heroTitle">好片在大屏上<em>重新发光</em></h1>
+        <p class="hero-lead">黑蚂蚁电视影院是面向客厅大屏的视频品牌平台，把高清正版电影、剧集与纪录片整理成可以一站看完的片单，让每一次家庭观影都有确定的品质。</p>
+        <div class="hero-intro">
+          作为深耕家庭影院场景的<a href="#analysis" class="kw">黑蚂蚁电视影院</a>品牌，我们持续运营自建片库与创作者社区，用专业策展、正版授权与真实口碑，为千万家庭提供值得信赖的客厅内容生态。
+        </div>
+        <div class="hero-actions">
+          <a class="btn-main" href="#videos">开始观影</a>
+          <a class="btn-line" href="#topics">查看专题</a>
+          <button class="btn-line" type="button" data-open="shareModal">分享给朋友</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <svg viewBox="0 0 800 600" role="img" aria-label="黑蚂蚁电视影院客厅大屏观影场景主视觉插画">
+            <defs>
+              <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#221a33"/><stop offset="1" stop-color="#0d0a14"/>
+              </linearGradient>
+              <linearGradient id="hg2" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#ff5a3c"/><stop offset="1" stop-color="#f2b544"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="600" fill="url(#hg1)"/>
+            <circle cx="620" cy="140" r="130" fill="#7b5cff" opacity=".18"/>
+            <circle cx="170" cy="470" r="150" fill="#ff5a3c" opacity=".14"/>
+            <rect x="96" y="150" width="608" height="316" rx="18" fill="#0b0910" stroke="#3b2f52" stroke-width="3"/>
+            <rect x="120" y="174" width="560" height="268" rx="8" fill="#171126"/>
+            <path d="M120 340 L300 250 L400 300 L500 220 L680 320 L680 442 L120 442 Z" fill="#221838" opacity=".85"/>
+            <circle cx="590" cy="220" r="26" fill="url(#hg2)"/>
+            <path d="M330 268 L330 348 L400 308 Z" fill="#f8f4ff" opacity=".92"/>
+            <rect x="140" y="190" width="120" height="12" rx="6" fill="#3a2d54"/>
+            <rect x="140" y="212" width="76" height="10" rx="5" fill="#2d2342"/>
+            <rect x="360" y="476" width="80" height="34" rx="8" fill="#2b2140"/>
+            <rect x="250" y="510" width="300" height="14" rx="7" fill="#2b2140"/>
+            <g fill="#ff5a3c" opacity=".9">
+              <circle cx="110" cy="110" r="5"/><circle cx="700" cy="500" r="5"/><circle cx="680" cy="80" r="4"/>
+            </g>
+            <g fill="#f2b544" opacity=".75">
+              <rect x="480" y="500" width="46" height="8" rx="4"/><rect x="540" y="500" width="26" height="8" rx="4"/>
+            </g>
+          </svg>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12,600+</b><span>高清正版片源</span></div>
+          <div class="stat"><b>380 万</b><span>大屏家庭用户</span></div>
+          <div class="stat"><b>9 年</b><span>持续运营口碑</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 长文 -->
+  <section class="sec analysis" id="analysis" aria-labelledby="analysisTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">品牌解析</span>
+          <h2 id="analysisTitle">读懂黑蚂蚁电视影院：一个客厅观影品牌的九年</h2>
+        </div>
+        <p class="sub">从片源结构、策展逻辑到社区口碑，我们把“在家看好片”这件事拆开讲清楚。</p>
+      </div>
+      <div class="analysis-grid">
+        <aside class="analysis-aside">
+          <h3>这一页在讲什么</h3>
+          <p>关键词解析约 950 字，分四个维度：片源与版权、策展与片单、大屏体验、社区与口碑。它同时是品牌故事与内容生态的说明。</p>
+          <div class="tag-row">
+            <span class="chip">正版授权</span>
+            <span class="chip">专业策展</span>
+            <span class="chip">大屏体验</span>
+            <span class="chip">内容生态</span>
+          </div>
+        </aside>
+        <div class="analysis-body">
+          <h3>一、片源不是越多越好，而是越“确定”越好</h3>
+          <p>很多人第一次打开黑蚂蚁电视影院，会以为这是一个“片很多”的平台。事实上，片源数量只是结果，我们真正花时间的是筛选。团队每年维护约 1.2 万部（集）内容，但内部评估池里被看过、被打分、被讨论过的片目是这个数字的数倍。每一部上架的黑蚂蚁电视影院片源，都要经过画质检测、音轨检测、字幕校对与播放稳定性抽检四道流程，任何一项不达标就会退回。</p>
+          <p>版权是底线。作为企业级运营的视频平台，我们与多家影视发行方、纪录片机构和独立创作者保持长期授权合作，正版片源在片名旁会标注授权来源与清晰度等级。高清、正版、可追溯，这三个词听起来朴素，却是家庭用户愿意长期留在一个官网上的根本原因。我们不追求一时的影视热点速递，而更愿意做一家“打开就放心”的影院。</p>
+          <h3>二、策展是黑蚂蚁电视影院真正的手艺</h3>
+          <p>片源解决了“有什么”，策展解决“看什么”。黑蚂蚁电视影院的核心方法叫“主题片单”：把同一情绪、同一场景或同一导演脉络的作品放在一起。例如冬季片单「银幕暖冬」，不是简单按热度排序，而是把适合全家围坐的温情片、适合深夜独看的纪录片、适合周末两小时沉浸的长片分层排列，并给出每部作品的推荐理由与观看时段建议。</p>
+          <p>专业策展团队由 7 位内容编辑与 3 位影视研究者组成，他们每周开一次选题会，讨论的不是“哪部流量高”，而是“这周观众需要什么样的陪伴”。这也是为什么很多用户说，来黑蚂蚁电视影院不是来刷片，而是来被推荐。我们希望片单本身成为一种内容产品：它有观点、有层次、有留白，而不是把海报铺满屏幕。</p>
+          <div class="pull">“把一部好片放在正确的时间、正确的情绪里，它才会被真正看完。”——黑蚂蚁电视影院策展组内部共识</div>
+          <h3>三、大屏体验：从“能播”到“好看”</h3>
+          <p>电视端的体验和手机完全不同：用户离屏幕三米远，遥控器操作路径长，家庭成员的偏好还不一致。黑蚂蚁电视影院在过去几年把大部分工程投入放在大屏适配上：首页信息层级压缩到三屏内可完成选片，播放页支持一键切换清晰度与音轨，字幕大小、画面比例、片头跳过都能在遥控器上两步完成。4K 专区与杜比视界片源会单独打标，避免用户误开高码率导致卡顿。</p>
+          <p>我们也不断优化“看不完”的问题。黑蚂蚁电视影院提供跨设备续播，家庭成员各自的观看记录独立保存；家长可以设置儿童模式与观看时长；老人模式则放大字号、简化操作。技术在这里不做炫技，只做减少打扰。很多家庭用户反馈，最打动他们的不是某个特效，而是“打开就是上次看到的地方”。</p>
+          <h3>四、社区与口碑：一个品牌的生命力</h3>
+          <p>如果说片库是骨架，策展是气质，那么社区就是黑蚂蚁电视影院的心跳。我们开放创作者入驻，影评人、剪辑师、纪录片爱好者、亲子观影博主都可以在这里发布影单与短片。平台为创作者提供正版素材引用规范、剪辑模板与流量扶持，优质内容会进入官网焦点位与专题企划。内容生态因此不是单向输出，而是持续生长的。</p>
+          <p>口碑来自真实。黑蚂蚁电视影院保留用户评价的公开展示，不隐藏差评，也不刷分；每季度发布一次内容透明度报告，说明下架原因与新增授权。我们相信，一个值得信赖的官网，不需要把每句话都说得很满，只需要把每件事做得可验证。九年持续运营，380 万家庭的选择，是这份笨功夫的结果，也是我们继续深耕家庭影院垂直领域的理由。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点内容 -->
+  <section class="sec" id="focus" aria-labelledby="focusTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">焦点推荐</span>
+          <h2 id="focusTitle">本周黑蚂蚁电视影院焦点片单</h2>
+        </div>
+        <p class="sub">编辑组从近 300 部新上架内容中选出 4 部重点作品，兼顾口碑、画质与家庭观看场景。</p>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-main">
+          <div class="focus-cover">
+            <svg viewBox="0 0 800 450" role="img" aria-label="纪录片《山河入席》封面：山峦与长桌的暖色插画">
+              <defs><linearGradient id="fc1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2238"/><stop offset="1" stop-color="#5a3a2c"/></linearGradient></defs>
+              <rect width="800" height="450" fill="url(#fc1)"/>
+              <circle cx="620" cy="110" r="58" fill="#f2b544" opacity=".85"/>
+              <path d="M0 320 L160 210 L300 300 L470 190 L640 290 L800 230 L800 450 L0 450 Z" fill="#1d1626"/>
+              <rect x="120" y="330" width="560" height="16" rx="8" fill="#e8d9c4" opacity=".9"/>
+              <rect x="160" y="356" width="14" height="60" fill="#e8d9c4" opacity=".7"/>
+              <rect x="626" y="356" width="14" height="60" fill="#e8d9c4" opacity=".7"/>
+              <g fill="#ff5a3c"><circle cx="260" cy="322" r="8"/><circle cx="400" cy="322" r="8"/><circle cx="540" cy="322" r="8"/></g>
+              <rect x="70" y="60" width="150" height="12" rx="6" fill="#f4efe6" opacity=".55"/>
+              <rect x="70" y="84" width="96" height="10" rx="5" fill="#f4efe6" opacity=".35"/>
+            </svg>
+          </div>
+          <div class="focus-body">
+            <h3>《山河入席》：一桌饭如何装下一座城</h3>
+            <p>黑蚂蚁电视影院年度自制纪录片，跟拍六座城市的家宴筹备。4K 拍摄，收录厨房原声与人声对白，适合全家一起看。编辑推荐语：它把“吃饭”拍成了地理与亲情。</p>
+            <div class="meta-row">
+              <span class="pill acc">独家自制</span>
+              <span class="pill">4K 高清</span>
+              <span class="pill">纪录片</span>
+              <span>导演 林砚舟</span>
+            </div>
+            <div class="ops">
+              <button class="op" type="button" data-like data-count="2841" aria-label="点赞">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 11v9H3v-9zM7 11l4-8c2 0 3 1 3 3v3h5a2 2 0 0 1 2 2l-1.5 8a2 2 0 0 1-2 1.6H7"/></svg>
+                <span>2841</span>
+              </button>
+              <button class="op" type="button" data-fav aria-label="收藏">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.4-7 10-7 10z"/></svg>
+                <span>收藏</span>
+              </button>
+              <button class="op" type="button" data-share aria-label="分享">分享</button>
+              <button class="op" type="button" data-open="reportModal" aria-label="反馈">反馈</button>
+            </div>
+          </div>
+        </article>
+        <div class="focus-list">
+          <article class="focus-item">
+            <span class="idx">01</span>
+            <div>
+              <h4>《夜航书房》第 2 季</h4>
+              <p>深夜读书访谈，每集 24 分钟，适合睡前一集。</p>
+              <div class="meta-row"><span class="pill">访谈</span><span>更新至第 6 集</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="idx">02</span>
+            <div>
+              <h4>《老片新看》修复专题</h4>
+              <p>十部经典影片 4K 修复，附导演手记与修复花絮。</p>
+              <div class="meta-row"><span class="pill acc">修复版</span><span>已上线 10 部</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="idx">03</span>
+            <div>
+              <h4>《厨房里的地理课》</h4>
+              <p>用一道地方菜讲一方水土，高清美食纪录短片。</p>
+              <div class="meta-row"><span class="pill">美食</span><span>共 12 集</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="idx">04</span>
+            <div>
+              <h4>《周末两小时》影单</h4>
+              <p>适合周五晚的轻松长片，编辑逐部写了推荐理由。</p>
+              <div class="meta-row"><span class="pill">片单</span><span>每月更新</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 视频内容 单列图文列表 -->
+  <section class="sec" id="videos" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);" aria-labelledby="videoTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">视频内容</span>
+          <h2 id="videoTitle">正在黑蚂蚁电视影院热播的原创内容</h2>
+        </div>
+        <p class="sub">每条内容均含片源信息、创作者与真实播放数据，可点赞、收藏与分享。</p>
+      </div>
+      <div class="video-list">
+
+        <article class="v-item">
+          <div class="v-thumb">
+            <svg viewBox="0 0 320 180" role="img" aria-label="《城市夜归人》视频封面：夜色街道与路灯剪影">
+              <rect width="320" height="180" fill="#141021"/>
+              <polygon points="0,180 0,110 60,90 110,120 170,80 230,105 320,70 320,180" fill="#241a38"/>
+              <rect x="42" y="96" width="30" height="84" fill="#1b1430"/>
+              <rect x="120" y="76" width="38" height="104" fill="#1b1430"/>
+              <rect x="228" y="88" width="34" height="92" fill="#1b1430"/>
+              <g fill="#f2b544"><rect x="50" y="108" width="8" height="8"/><rect x="64" y="108" width="8" height="8"/><rect x="50" y="126" width="8" height="8"/><rect x="132" y="92" width="8" height="8"/><rect x="146" y="92" width="8" height="8"/><rect x="240" y="104" width="8" height="8"/></g>
+              <circle cx="262" cy="44" r="16" fill="#ff5a3c"/>
+              <rect x="250" y="62" width="4" height="26" fill="#ff5a3c" opacity=".6"/>
+            </svg>
+          </div>
+          <div class="v-main">
+            <h4>《城市夜归人》EP04：凌晨两点的便利店</h4>
+            <p>长期跟拍夜班店员与深夜顾客，记录城市另一套作息。本集完整保留店内环境声，适合戴耳机观看。</p>
+            <div class="meta-row"><span class="pill">城市探索</span><span class="pill acc">原创</span><span>创作者 沈一川</span><span>12:48</span></div>
+          </div>
+          <div class="v-side">
+            <b>86.4 万</b>播放
+            <div class="ops">
+              <button class="op" type="button" data-like data-count="6210" aria-label="点赞"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 11v9H3v-9zM7 11l4-8c2 0 3 1 3 3v3h5a2 2 0 0 1 2 2l-1.5 8a2 2 0 0 1-2 1.6H7"/></svg><span>6210</span></button>
+              <button class="op" type="button" data-fav aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.4-7 10-7 10z"/></svg><span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="v-item">
+          <div class="v-thumb">
+            <svg viewBox="0 0 320 180" role="img" aria-label="《一锅老汤》视频封面：灶台与汤锅的暖色插画">
+              <rect width="320" height="180" fill="#2c1c17"/>
+              <rect x="0" y="128" width="320" height="52" fill="#1b100c"/>
+              <ellipse cx="160" cy="128" rx="62" ry="16" fill="#e8b46b"/>
+              <path d="M104 128 Q160 96 216 128 L206 150 Q160 168 114 150 Z" fill="#c67a3d"/>
+              <g stroke="#f4e3cb" stroke-width="4" fill="none" opacity=".55">
+                <path d="M140 96 q8 -18 0 -34"/><path d="M170 92 q10 -20 2 -38"/><path d="M196 98 q7 -16 0 -30"/>
+              </g>
+              <rect x="34" y="42" width="70" height="9" rx="4" fill="#f4e3cb" opacity=".45"/>
+              <rect x="34" y="60" width="46" height="8" rx="4" fill="#f4e3cb" opacity=".3"/>
+              <circle cx="270" cy="52" r="18" fill="#f2b544" opacity=".85"/>
+            </svg>
+          </div>
+          <div class="v-main">
+            <h4>《一锅老汤》：四小时熬出的家常味</h4>
+            <p>不加速、不剪辑步骤，完整展示一锅高汤的火候与时间。附带文字版配方与替代食材清单。</p>
+            <div class="meta-row"><span class="pill">美食烹饪</span><span class="pill acc">教程</span><span>创作者 阿禾厨房</span><span>23:10</span></div>
+          </div>
+          <div class="v-side">
+            <b>142.7 万</b>播放
+            <div class="ops">
+              <button class="op" type="button" data-like data-count="10240" aria-label="点赞"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 11v9H3v-9zM7 11l4-8c2 0 3 1 3 3v3h5a2 2 0 0 1 2 2l-1.5 8a2 2 0 0 1-2 1.6H7"/></svg><span>10240</span></button>
+              <button class="op" type="button" data-fav aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.4-7 10-7 10z"/></svg><span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="v-item">
+          <div class="v-thumb">
+            <svg viewBox="0 0 320 180" role="img" aria-label="《镜头之后》视频封面：摄影机与灯架剪影">
+              <rect width="320" height="180" fill="#101823"/>
+              <circle cx="248" cy="56" r="34" fill="#7b5cff" opacity=".28"/>
+              <rect x="56" y="72" width="86" height="56" rx="8" fill="#1d2a3a"/>
+              <rect x="142" y="92" width="30" height="16" rx="4" fill="#1d2a3a"/>
+              <circle cx="76" cy="100" r="16" fill="#2c3d52"/>
+              <circle cx="76" cy="100" r="7" fill="#7b5cff"/>
+              <polygon points="172,92 208,72 208,128 172,108" fill="#2c3d52"/>
+              <rect x="214" y="40" width="5" height="100" fill="#33445c"/>
+              <rect x="196" y="40" width="42" height="18" rx="4" fill="#f2b544"/>
+              <rect x="30" y="148" width="260" height="6" rx="3" fill="#22303f"/>
+            </svg>
+          </div>
+          <div class="v-main">
+            <h4>《镜头之后》：一支纪录短片的 17 次重剪</h4>
+            <p>创作者自述剪辑取舍：为什么删掉最漂亮的一镜，如何用声音替代旁白。附时间线截图。</p>
+            <div class="meta-row"><span class="pill">创作幕后</span><span>创作者 顾南枝</span><span>18:02</span></div>
+          </div>
+          <div class="v-side">
+            <b>41.2 万</b>播放
+            <div class="ops">
+              <button class="op" type="button" data-like data-count="3388" aria-label="点赞"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 11v9H3v-9zM7 11l4-8c2 0 3 1 3 3v3h5a2 2 0 0 1 2 2l-1.5 8a2 2 0 0 1-2 1.6H7"/></svg><span>3388</span></button>
+              <button class="op" type="button" data-fav aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.4-7 10-7 10z"/></svg><span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="v-item">
+          <div class="v-thumb">
+            <svg viewBox="0 0 320 180" role="img" aria-label="《山野来信》视频封面：绿色山脊与云层">
+              <rect width="320" height="180" fill="#0f1d18"/>
+              <circle cx="64" cy="44" r="20" fill="#f2b544" opacity=".8"/>
+              <path d="M0 132 L70 84 L132 126 L200 76 L268 118 L320 96 L320 180 L0 180 Z" fill="#1d3a2c"/>
+              <path d="M0 152 L64 118 L140 150 L214 112 L288 146 L320 134 L320 180 L0 180 Z" fill="#2c5842"/>
+              <g fill="#e8f3e9" opacity=".5"><ellipse cx="150" cy="52" rx="46" ry="12"/><ellipse cx="196" cy="44" rx="30" ry="9"/></g>
+              <rect x="236" y="140" width="4" height="30" fill="#c9dccb"/>
+              <polygon points="240,140 268,148 240,156" fill="#ff5a3c"/>
+            </svg>
+          </div>
+          <div class="v-main">
+            <h4>《山野来信》第 9 期：在海拔 1800 米住一周</h4>
+            <p>徒步、取水、生火与夜间记录，全片无解说，只留自然声与字幕。适合大屏慢看。</p>
+            <div class="meta-row"><span class="pill">户外活动</span><span class="pill acc">治愈影像</span><span>创作者 林木木</span><span>27:36</span></div>
+          </div>
+          <div class="v-side">
+            <b>63.9 万</b>播放
+            <div class="ops">
+              <button class="op" type="button" data-like data-count="4871" aria-label="点赞"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 11v9H3v-9zM7 11l4-8c2 0 3 1 3 3v3h5a2 2 0 0 1 2 2l-1.5 8a2 2 0 0 1-2 1.6H7"/></svg><span>4871</span></button>
+              <button class="op" type="button" data-fav aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.4-7 10-7 10z"/></svg><span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="v-item">
+          <div class="v-thumb">
+            <svg viewBox="0 0 320 180" role="img" aria-label="《老电影修复手记》视频封面：胶片盘与光斑">
+              <rect width="320" height="180" fill="#1a1410"/>
+              <circle cx="118" cy="92" r="52" fill="#2a2018"/>
+              <circle cx="118" cy="92" r="40" fill="#3a2c20"/>
+              <circle cx="118" cy="92" r="8" fill="#f2b544"/>
+              <g fill="#1a1410"><circle cx="118" cy="60" r="7"/><circle cx="118" cy="124" r="7"/><circle cx="86" cy="92" r="7"/><circle cx="150" cy="92" r="7"/></g>
+              <rect x="196" y="56" width="88" height="72" rx="6" fill="#2a2018"/>
+              <rect x="206" y="66" width="68" height="52" rx="3" fill="#4a3826"/>
+              <g fill="#f2b544" opacity=".7"><rect x="214" y="74" width="20" height="6"/><rect x="214" y="86" width="34" height="6"/><rect x="214" y="98" width="26" height="6"/></g>
+              <circle cx="270" cy="36" r="12" fill="#ff5a3c" opacity=".55"/>
+            </svg>
+          </div>
+          <div class="v-main">
+            <h4>《老电影修复手记》：一帧画面要修多久</h4>
+            <p>跟拍修复师工作台，展示划痕、抖动与色彩偏移的处理过程，讲解 4K 修复的基本流程。</p>
+            <div class="meta-row"><span class="pill">知识科普</span><span>创作者 老胶片档案</span><span>15:44</span></div>
+          </div>
+          <div class="v-side">
+            <b>28.5 万</b>播放
+            <div class="ops">
+              <button class="op" type="button" data-like data-count="2140" aria-label="点赞"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 11v9H3v-9zM7 11l4-8c2 0 3 1 3 3v3h5a2 2 0 0 1 2 2l-1.5 8a2 2 0 0 1-2 1.6H7"/></svg><span>2140</span></button>
+              <button class="op" type="button" data-fav aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.4-7 10-7 10z"/></svg><span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="sec" id="topics" aria-labelledby="topicTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">专题企划</span>
+          <h2 id="topicTitle">黑蚂蚁电视影院的三个长期企划</h2>
+        </div>
+        <p class="sub">专题不是一次性的合集，而是持续更新、有明确策展逻辑的内容项目。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="st">专题 01 · 季节片单</span>
+          <h3>银幕暖冬</h3>
+          <p>为冬季家庭观影设计的暖色调片单，包含亲情长片、治愈纪录与适合围坐观看的经典重映。</p>
+          <ul>
+            <li>《山河入席》家宴篇 · 4K 正版</li>
+            <li>《冬夜厨房》12 集短纪录</li>
+            <li>经典重映《小城春秋》修复版</li>
+          </ul>
+          <span class="status"><i></i>更新中 · 已上线 128 部</span>
+        </article>
+        <article class="topic">
+          <span class="st">专题 02 · 修复计划</span>
+          <h3>老片新看</h3>
+          <p>与修复机构合作，把经典影片以 4K 重新呈现，并邀请影评人撰写导览，让老片被新一代观众看见。</p>
+          <ul>
+            <li>修复花絮《一帧的耐心》</li>
+            <li>导演手记独家音频导览</li>
+            <li>影评人对谈《重看的意义》</li>
+          </ul>
+          <span class="status"><i></i>每月上线 2 部</span>
+        </article>
+        <article class="topic">
+          <span class="st">专题 03 · 创作者扶持</span>
+          <h3>新导演短片季</h3>
+          <p>面向独立创作者的短片征集与展映企划，入选作品将在官网焦点位与电视端专区同步推荐。</p>
+          <ul>
+            <li>往期入选《潮汐之间》</li>
+            <li>创作课：十分钟讲清一个故事</li>
+            <li>报名通道与评审标准公示</li>
+          </ul>
+          <span class="status"><i></i>第三期报名中</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者 双列简介 -->
+  <section class="sec" id="authors" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);" aria-labelledby="authorTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">创作者矩阵</span>
+          <h2 id="authorTitle">在官网持续更新的创作者们</h2>
+        </div>
+        <p class="sub">黑蚂蚁电视影院为创作者提供正版素材规范、剪辑支持与专题推荐位。</p>
+      </div>
+      <div class="author-grid">
+
+        <article class="author">
+          <div class="author-top">
+            <div class="avatar" style="background:#ff5a3c">沈</div>
+            <div><h3>沈一川</h3><span>城市探索 · 长期记录者</span></div>
+          </div>
+          <p>拍了六年城市夜班人群，习惯在凌晨出门，带着一支定焦镜头和录音笔。作品节奏慢、信息密，喜欢保留环境声。他相信城市的真实藏在便利店和公交末班车里。</p>
+          <div class="author-data"><span><b>86</b>作品</span><span><b>21.4 万</b>粉丝</span></div>
+          <button class="more" type="button" data-open="authorModal" data-author="沈一川" data-field="城市探索 · 长期记录者" data-desc="拍了六年城市夜班人群，作品以长镜头和环境声为主，代表系列《城市夜归人》。">查看作者详情</button>
+        </article>
+
+        <article class="author">
+          <div class="author-top">
+            <div class="avatar" style="background:#7b5cff">顾</div>
+            <div><h3>顾南枝</h3><span>创作幕后 · 剪辑师</span></div>
+          </div>
+          <p>纪录片剪辑师，参与过十余部院线纪录长片。她在黑蚂蚁电视影院开设幕后专栏，讲选题、讲取舍，也讲那些被删掉的漂亮镜头，是站内被收藏最多的创作者之一。</p>
+          <div class="author-data"><span><b>54</b>作品</span><span><b>18.2 万</b>粉丝</span></div>
+          <button class="more" type="button" data-open="authorModal" data-author="顾南枝" data-field="创作幕后 · 剪辑师" data-desc="纪录片剪辑师，幕后专栏作者，擅长把创作过程讲得具体、可操作，代表系列《镜头之后》。">查看作者详情</button>
+        </article>
+
+        <article class="author">
+          <div class="author-top">
+            <div class="avatar" style="background:#2fbf71">禾</div>
+            <div><h3>阿禾厨房</h3><span>美食烹饪 · 家常菜教程</span></div>
+          </div>
+          <p>从外婆的灶台开始拍视频，坚持不加速、不省略步骤。她的教程会标注替代食材与失败原因，评论区常见“照着做成功了”。在黑蚂蚁电视影院更新已满三年。</p>
+          <div class="author-data"><span><b>132</b>作品</span><span><b>46.7 万</b>粉丝</span></div>
+          <button class="more" type="button" data-open="authorModal" data-author="阿禾厨房" data-field="美食烹饪 · 家常菜教程" data-desc="以完整、不加速的家常菜教程著称，强调可复现性，代表系列《一锅老汤》。">查看作者详情</button>
+        </article>
+
+        <article class="author">
+          <div class="author-top">
+            <div class="avatar" style="background:#f2b544;color:#3a2a00">林</div>
+            <div><h3>林木木</h3><span>户外活动 · 山野影像</span></div>
+          </div>
+          <p>常年在山里，拍摄无解说自然影像。他认为大屏最好的用处是让人安静下来，所以作品多留白、少剪辑。所有拍摄遵守无痕山林原则，并公开拍摄路线。</p>
+          <div class="author-data"><span><b>67</b>作品</span><span><b>15.9 万</b>粉丝</span></div>
+          <button class="more" type="button" data-open="authorModal" data-author="林木木" data-field="户外活动 · 山野影像" data-desc="无解说自然影像创作者，坚持无痕山林，公开拍摄路线，代表系列《山野来信》。">查看作者详情</button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section class="sec" id="boards" aria-labelledby="boardTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">数据榜单</span>
+          <h2 id="boardTitle">口碑与热度：黑蚂蚁电视影院本周榜</h2>
+        </div>
+        <p class="sub">榜单由真实播放、完播率与评价综合计算，每周一零点更新。</p>
+      </div>
+      <div class="board-grid">
+        <div class="board">
+          <h3><span>热</span>热度榜</h3>
+          <ol>
+            <li><i>1</i><div>《一锅老汤》第 12 集<small>美食烹饪 · 142.7 万播放</small></div></li>
+            <li><i>2</i><div>《山河入席》第三集<small>纪录片 · 98.3 万播放</small></div></li>
+            <li><i>3</i><div>《城市夜归人》EP04<small>城市探索 · 86.4 万播放</small></div></li>
+            <li><i>4</i><div>《山野来信》第 9 期<small>户外活动 · 63.9 万播放</small></div></li>
+          </ol>
+        </div>
+        <div class="board">
+          <h3><span>新</span>新人榜</h3>
+          <ol>
+            <li><i>1</i><div>「旧唱片客厅」<small>音乐现场 · 入驻 42 天</small></div></li>
+            <li><i>2</i><div>「阳台植物志」<small>生活方式 · 入驻 61 天</small></div></li>
+            <li><i>3</i><div>「小城放映员」<small>在地文化 · 入驻 88 天</small></div></li>
+            <li><i>4</i><div>「深夜手作间」<small>手作 DIY · 入驻 95 天</small></div></li>
+          </ol>
+        </div>
+        <div class="board">
+          <h3><span>评</span>口碑榜</h3>
+          <ol>
+            <li><i>1</i><div>《老片新看》修复专题<small>综合评分 9.4 / 10</small></div></li>
+            <li><i>2</i><div>《夜航书房》第 2 季<small>综合评分 9.2 / 10</small></div></li>
+            <li><i>3</i><div>《镜头之后》剪辑课<small>综合评分 9.1 / 10</small></div></li>
+            <li><i>4</i><div>《厨房里的地理课》<small>综合评分 8.9 / 10</small></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 双列短评 + 引用 -->
+  <section class="sec" id="comments" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);" aria-labelledby="commentTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">用户评价</span>
+          <h2 id="commentTitle">家庭用户怎么评价黑蚂蚁电视影院</h2>
+        </div>
+        <p class="sub">我们保留真实评价，包括不满意的部分。</p>
+      </div>
+      <div class="comment-wrap">
+        <div class="comment-grid">
+          <div class="cm"><div class="who"><span class="mini-av" style="background:#ff5a3c">周</span><b>周末放映员</b><em>使用 2 年</em></div>片单是真的用心，冬天那个专题我们全家看了三部，孩子第一次完整看完一部长片。</div>
+          <div class="cm"><div class="who"><span class="mini-av" style="background:#7b5cff">老</span><b>老赵在家</b><em>使用 4 年</em></div>续播做得不错，电视和手机能接着看。缺点是有时新片上架提示不够明显，得自己翻。</div>
+          <div class="cm"><div class="who"><span class="mini-av" style="background:#2fbf71">橙</span><b>橙子妈妈</b><em>使用 1 年</em></div>儿童模式好用，时长限制和内容过滤都有。希望能再增加一些科普类短片。</div>
+          <div class="cm"><div class="who"><span class="mini-av" style="background:#f2b544;color:#3a2a00">阿</span><b>阿汤不加糖</b><em>使用 8 个月</em></div>高清是真的高清，投到 100 寸也不糊。字幕选项比较全，老人也能看清。</div>
+          <div class="cm"><div class="who"><span class="mini-av" style="background:#3a7bd5">夜</span><b>夜班回来</b><em>使用 3 年</em></div>喜欢那些不吵闹的纪录片，凌晨看很合适。客服回复速度一般，提过一次反馈两天才有回音。</div>
+          <div class="cm"><div class="who"><span class="mini-av" style="background:#c0392b">小</span><b>小满</b><em>使用 5 个月</em></div>创作者内容比想象中扎实，不是随便剪剪那种。我照着《一锅老汤》做过一次，成功了。</div>
+        </div>
+        <aside class="quote-card">
+          <div>
+            <h3>一条被置顶的长评</h3>
+            <blockquote>“家里老人不爱用智能电视，黑蚂蚁电视影院的老人模式是少数他能自己点开的界面。字大、层级少，这点比很多平台都强。”</blockquote>
+            <blockquote>“唯一希望的是专题能再多一点，现在好看的片单看完就想找下一个。”</blockquote>
+          </div>
+          <div class="rating">★ 4.7 <small>综合评分 · 来自 12,860 条真实评价</small></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + FAQ -->
+  <section class="sec" id="faq" aria-labelledby="infoTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">动态与帮助</span>
+          <h2 id="infoTitle">企业动态与常见问题</h2>
+        </div>
+        <p class="sub">官网发布、版本更新与使用帮助都在这里集中说明。</p>
+      </div>
+      <div class="info-grid">
+        <div>
+          <h3 style="font-size:18px;margin-bottom:14px;">企业动态</h3>
+          <ul class="news">
+            <li><time>2026-11-26</time><div><b>「银幕暖冬」冬季片单正式上线</b>新增 128 部高清正版片源，含 16 部 4K 修复作品。</div></li>
+            <li><time>2026-11-25</time><div><b>创作者扶持计划第三期开放报名</b>面向独立短片创作者，入选作品将获得官网焦点位推荐。</div></li>
+            <li><time>2026-11-22</time><div><b>大屏端 4.2 版本发布</b>优化续播逻辑，新增杜比视界片源筛选与字幕一键放大。</div></li>
+            <li><time>2026-11-18</time><div><b>内容透明度季度报告发布</b>公开本季度新增授权、下架原因与用户反馈处理结果。</div></li>
+          </ul>
+          <h3 style="font-size:18px;margin:24px 0 14px;">合作伙伴</h3>
+          <div class="partners">
+            <span class="partner">晨光发行</span>
+            <span class="partner">山大纪录</span>
+            <span class="partner">帧率影业</span>
+            <span class="partner">云岩修复实验室</span>
+            <span class="partner">声场音频</span>
+          </div>
+        </div>
+        <div class="faq">
+          <h3 style="font-size:18px;margin-bottom:14px;">常见问题</h3>
+          <details open>
+            <summary>黑蚂蚁电视影院的内容是正版吗？</summary>
+            <p>是。官网所有影视内容均获得发行方或创作者授权，片名旁会标注授权来源与清晰度等级。修复类内容另附修复机构信息。</p>
+          </details>
+          <details>
+            <summary>支持哪些设备观看？</summary>
+            <p>支持智能电视、电视盒子、投影仪、手机与平板。同一账号可登录多台设备，观看记录按家庭成员独立保存。</p>
+          </details>
+          <details>
+            <summary>如何参加创作者扶持计划？</summary>
+            <p>在页面上方点击「投稿入口」，填写作品信息与联系方式。评审周期约 15 个工作日，入选结果将通过站内信通知。</p>
+          </details>
+          <details>
+            <summary>高清片源对网络有什么要求？</summary>
+            <p>1080P 建议 20Mbps 以上带宽，4K 建议 60Mbps 以上。播放页会根据实时网络自动调整码率，也可手动锁定清晰度。</p>
+          </details>
+          <details>
+            <summary>儿童模式可以设置时长吗？</summary>
+            <p>可以。家长在设置中可限制单次观看时长与每日总时长，并选择内容分级范围。儿童模式的观看记录不计入成人档案。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿联系 -->
+  <section class="sec" id="submit" aria-labelledby="submitTitle">
+    <div class="wrap">
+      <div class="submit-band">
+        <div>
+          <h2 id="submitTitle">把你的作品带到黑蚂蚁电视影院</h2>
+          <p>我们长期征集纪录短片、城市影像、美食与户外题材作品。提交邮箱即可收到投稿指南与素材规范，创作者社区每周开放一次线上答疑。</p>
+        </div>
+        <div>
+          <form class="submit-form" onsubmit="return false;">
+            <label class="sr" for="subEmail">投稿邮箱</label>
+            <input id="subEmail" type="email" placeholder="填写你的邮箱，获取投稿指南">
+            <button type="button" id="subBtn">提交</button>
+          </form>
+          <p style="font-size:12.5px;color:#a89ec4;margin-top:10px;">我们不会将你的信息用于投稿以外的用途。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="brand-mark">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="20" cy="22" r="5" fill="#ff5a3c"/><circle cx="20" cy="42" r="5" fill="#ff5a3c"/><circle cx="44" cy="22" r="5" fill="#ff5a3c"/><circle cx="44" cy="42" r="5" fill="#ff5a3c"/><rect x="26" y="30" width="12" height="4" fill="#f4f0ff"/></svg>
+          </span>
+          <span class="brand-name">黑蚂蚁电视影院<small>BLACK ANT CINEMA</small></span>
+        </div>
+        <p>黑蚂蚁电视影院官方网站 · 专注家庭大屏观影的高清正版内容平台，持续运营中。我们相信好内容值得被认真对待，也值得被一家人一起看完。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#focus">焦点推荐</a>
+        <a href="#videos">视频内容</a>
+        <a href="#topics">专题企划</a>
+        <a href="#boards">数据榜单</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#comments">用户评价</a>
+        <a href="#submit" data-open="submitModal">投稿入口</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <span>品牌故事</span>
+        <span>企业动态</span>
+        <span>合作与授权</span>
+        <span>联系邮箱：hello@blackant.cinema</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2017–2026 黑蚂蚁电视影院 版权所有 · 持续运营中</span>
+      <span>增值电信业务经营许可证：示例编号 · 网络文化经营许可证：示例编号</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="smTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="smTitle">投稿入口</h3>
+    <p>请填写作品基本信息，我们的编辑会在 15 个工作日内回复。支持纪录短片、城市影像、美食与户外题材。</p>
+    <div class="field"><label for="smName">创作者昵称</label><input id="smName" type="text" placeholder="例如：林木木"></div>
+    <div class="field"><label for="smMail">联系邮箱</label><input id="smMail" type="email" placeholder="you@example.com"></div>
+    <div class="field"><label for="smDesc">作品简介</label><textarea id="smDesc" placeholder="片长、题材、拍摄方式，以及你希望被推荐的理由"></textarea></div>
+    <button class="btn-main" type="button" style="margin-top:16px;" data-fake-submit>提交作品信息</button>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="shTitle">分享黑蚂蚁电视影院</h3>
+    <p>把这一页发给同样喜欢在家看片的朋友，或复制链接自行保存。</p>
+    <div class="share-row">
+      <span data-share-item="微信">微信</span>
+      <span data-share-item="微博">微博</span>
+      <span data-share-item="QQ">QQ</span>
+      <span data-copy-link>复制链接</span>
+    </div>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="rpTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="rpTitle">反馈与举报</h3>
+    <p>如遇到播放异常、内容问题或版权疑虑，请留下说明，我们会逐条核实。</p>
+    <div class="field"><label for="rpText">问题描述</label><textarea id="rpText" placeholder="请描述具体情况，例如片名、时间点与现象"></textarea></div>
+    <button class="btn-main" type="button" style="margin-top:16px;" data-fake-submit>提交反馈</button>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="auTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="auTitle">创作者详情</h3>
+    <p id="auField" style="color:var(--accent-2);font-weight:600;"></p>
+    <p id="auDesc"></p>
+    <button class="btn-line" type="button" data-close>关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航 */
+  var navToggle=document.getElementById('navToggle');
+  var mobilePanel=document.getElementById('mobilePanel');
+  navToggle.addEventListener('click',function(){
+    var open=mobilePanel.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mobilePanel.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mobilePanel.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* 搜索反馈 */
+  var q=document.getElementById('q');
+  var searchBtn=document.getElementById('searchBtn');
+  var hint=document.getElementById('searchHint');
+  var index=[
+    '山河入席 纪录片','城市夜归人 城市探索','一锅老汤 美食教程','镜头之后 创作幕后',
+    '山野来信 户外影像','老片新看 修复专题','银幕暖冬 冬季片单','新导演短片季 扶持计划',
+    '沈一川','顾南枝','阿禾厨房','林木木'
+  ];
+  function doSearch(){
+    var v=q.value.trim();
+    if(!v){hint.innerHTML='<p>输入片名或创作者昵称，例如：<b>山河入席</b></p>';hint.classList.add('on');return;}
+    var hits=index.filter(function(s){return s.indexOf(v)>-1;});
+    if(hits.length){
+      hint.innerHTML='<p>为你找到 '+hits.length+' 条相关内容：</p>'+hits.slice(0,5).map(function(s){return '<p>· '+s+'</p>';}).join('');
+    }else{
+      hint.innerHTML='<p>暂无与「'+v+'」匹配的片目，试试 <b>纪录片</b> 或 <b>城市夜归人</b>。</p>';
+    }
+    hint.classList.add('on');
+  }
+  searchBtn.addEventListener('click',doSearch);
+  q.addEventListener('input',function(){if(q.value.trim()){doSearch();}else{hint.classList.remove('on');}});
+  q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+  document.addEventListener('click',function(e){
+    if(!e.target.closest('.search-box')) hint.classList.remove('on');
+  });
+
+  /* 点赞 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('[data-like]');
+    if(like){
+      var span=like.querySelector('span');
+      var n=parseInt(span.textContent.replace(/[^\d]/g,''),10)||0;
+      if(like.classList.toggle('on')){
+        span.textContent=n+1; showToast('已点赞，感谢支持原创内容');
+      }else{
+        span.textContent=Math.max(0,n-1); showToast('已取消点赞');
+      }
+    }
+    var fav=e.target.closest('[data-fav]');
+    if(fav){
+      var on=fav.classList.toggle('on');
+      var s=fav.querySelector('span');
+      if(s) s.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入我的片单':'已从片单移除');
+    }
+  });
+
+  /* 弹窗通用 */
+  function openModal(id){
+    var m=document.getElementById(id);
+    if(m){m.classList.add('open');}
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-open]');
+    if(t){e.preventDefault();openModal(t.getAttribute('data-open'));}
+    var c=e.target.closest('[data-close]');
+    if(c){var card=c.closest('.modal');if(card)card.classList.remove('open');}
+    if(e.target.classList.contains('modal')){e.target.classList.remove('open');}
+    var au=e.target.closest('[data-author]');
+    if(au){
+      document.getElementById('auTitle').textContent=au.getAttribute('data-author');
+      document.getElementById('auField').textContent=au.getAttribute('data-field');
+      document.getElementById('auDesc').textContent=au.getAttribute('data-desc');
+    }
+    var fs=e.target.closest('[data-fake-submit]');
+    if(fs){
+      var card2=fs.closest('.modal');
+      if(card2)card2.classList.remove('open');
+      showToast('已收到，我们会在工作日内回复');
+    }
+    var shareItem=e.target.closest('[data-share-item]');
+    if(shareItem){showToast('已生成'+shareItem.getAttribute('data-share-item')+'分享内容');}
+    var copy=e.target.closest('[data-copy-link]');
+    if(copy){
+      var text='黑蚂蚁电视影院 · 官方网站';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动分享');});
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    }
+    var shareBtn=e.target.closest('[data-share]');
+    if(shareBtn){openModal('shareModal');}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){document.querySelectorAll('.modal.open').forEach(function(m){m.classList.remove('open');});}
+  });
+
+  /* 投稿邮箱 */
+  var subBtn=document.getElementById('subBtn');
+  var subEmail=document.getElementById('subEmail');
+  subBtn.addEventListener('click',function(){
+    var v=subEmail.value.trim();
+    if(!v||v.indexOf('@')<0){showToast('请填写有效的邮箱地址');return;}
+    subEmail.value='';showToast('投稿指南已发送至你的邮箱');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>600){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 首屏数据滚动 */
+  var stats=document.querySelectorAll('.stat b');
+  var done=false;
+  function animateStats(){
+    if(done)return;done=true;
+    stats.forEach(function(el){
+      var raw=el.textContent;
+      var num=parseFloat(raw.replace(/[^\d.]/g,''));
+      if(!num)return;
+      var suffix=raw.replace(/[\d.,\s]/g,'');
+      var started=null;
+      function step(ts){
+        if(!started)started=ts;
+        var p=Math.min((ts-started)/900,1);
+        var val=Math.floor(num*(0.2+0.8*p));
+        el.textContent=val.toLocaleString('en-US')+suffix;
+        if(p<1)requestAnimationFrame(step);
+        else el.textContent=raw;
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){if(en.isIntersecting)animateStats();});
+    },{threshold:.4});
+    var hero=document.querySelector('.hero-stats');
+    if(hero)io.observe(hero);
+  }else{animateStats();}
+
+  /* 锚点滚动偏移（吸顶双栏高度） */
+  function setOffset(){
+    var shell=document.querySelector('.sticky-shell');
+    if(shell){
+      document.documentElement.style.setProperty('--head-h',shell.offsetHeight+'px');
+    }
+  }
+  setOffset();
+  window.addEventListener('resize',setOffset);
+})();
+</script>
+</body>
+              </html>
